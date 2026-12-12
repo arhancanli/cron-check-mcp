@@ -10,7 +10,7 @@
       "license": "MIT",
       "dependencies": {
         "@modelcontextprotocol/sdk": "1.30.1",
-        "cronstrue": "3.27.0",
+        "cronstrue": "3.66.0",
         "zod": "4.6.5"
       },
       "bin": {
@@ -251,9 +251,9 @@
       }
     },
     "node_modules/cronstrue": {
-      "version": "3.27.0",
-      "resolved": "https://registry.npmjs.org/cronstrue/-/cronstrue-3.27.0.tgz",
-      "integrity": "sha512-AKhV4ilvx73NmicrZCGASdszUIf2ew0A/6jQQTh4pu3lIUzgWOGjT3Gv3CGIcTQ/p8Qy/tZuCmlaOftj8PXaNg==",
+      "version": "3.66.0",
+      "resolved": "https://registry.npmjs.org/cronstrue/-/cronstrue-3.66.0.tgz",
+      "integrity": "sha512-p/Vtxv04dpdayMBRhsUy8cMI5dQrDvqlRDybH8UQYORQl5Oi4nKrH1WNmLDlREEdo1FOcHBooZRmdi560G8afA==",
       "license": "MIT",
       "bin": {
         "cronstrue": "bin/cli.js"
